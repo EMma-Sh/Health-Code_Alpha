@@ -1,0 +1,15 @@
+Example console snippet (your numbers will vary):
+
+=== Dataset: diabetes ===
+Training logistic...
+logistic -> acc: 0.7792, prec: 0.7534, rec: 0.6522, f1: 0.6991
+Saved models/diabetes__logistic.joblib
+Training rf...
+rf -> acc: 0.7656, prec: 0.7407, rec: 0.6304, f1: 0.6800
+Saved models/diabetes__rf.joblib
+Training svm...
+svm -> acc: 0.7727, prec: 0.7462, rec: 0.6391, f1: 0.6871
+Saved models/diabetes__svm.joblib
+Training xgb...
+xgb -> acc: 0.7792, prec: 0.7600, rec: 0.6522, f1: 0.7026
+Saved models/diabetes__xgb.joblib
